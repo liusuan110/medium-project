@@ -1,0 +1,6 @@
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.compileall]
+note = "Use PYTHONPYCACHEPREFIX=.pycache when compiling on macOS sandboxed environments."

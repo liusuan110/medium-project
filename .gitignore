@@ -1,0 +1,13 @@
+.env
+.venv/
+.cache/
+.pytest_cache/
+.pycache/
+__pycache__/
+*.py[cod]
+models/*.task
+models/*.tflite
+models/vosk-model-small-cn-0.22/
+models/voiceprint/
+models/voiceprint_emb/
+.DS_Store
